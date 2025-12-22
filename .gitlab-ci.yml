@@ -1,13 +1,14 @@
 stages:
   - module-pipelines
 
-
 frontend:
   stage: module-pipelines
   trigger:
     include:
       - "/frontend/.gitlab-ci.yml"
     strategy: depend
+  variables:
+    VERSION: "1.0.${CI_PIPELINE_ID}"
   only:
     changes:
       - frontend/**/*
@@ -18,6 +19,8 @@ backend:
     include:
       - "/backend/.gitlab-ci.yml"
     strategy: depend
+  variables:
+    VERSION: "1.0.${CI_PIPELINE_ID}"
   only:
     changes:
       - backend/**/*
