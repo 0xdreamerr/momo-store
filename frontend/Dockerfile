@@ -1,8 +1,6 @@
 FROM node:18-alpine AS builder
 
-ARG VUE_APP_API_URL
 ENV NODE_OPTIONS="--openssl-legacy-provider"
-ENV VUE_APP_API_URL=$VUE_APP_API_URL
 
 WORKDIR /usr/src/app
 
@@ -12,6 +10,7 @@ RUN npm install
 
 COPY . .
 
+ENV NODE_ENV=production
 RUN npm run build
 
 FROM nginx:alpine
