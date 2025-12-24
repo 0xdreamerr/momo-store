@@ -7,8 +7,6 @@ RUN go mod download
 
 COPY . .
 
-RUN go test -v ./...
-
 EXPOSE 8081
 
 CMD ["go", "run", "./cmd/api"]

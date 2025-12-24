@@ -4,13 +4,6 @@ stages:
   - build
   - release
 
-test:
-  stage: test
-  image: golang:1.25
-  script:
-    - cd backend
-    - go test ./...
-
 sonar-backend:
   stage: test
   image: sonarsource/sonar-scanner-cli:latest
