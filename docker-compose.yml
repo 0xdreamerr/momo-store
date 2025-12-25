@@ -1,0 +1,31 @@
+services:
+  momo-backend: 
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: momo-backend
+    ports:
+      - "8081:8081"
+    networks:
+      - momo-store
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://localhost:8081/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 10s
+    
+
+  momo-frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: momo-frontend
+    ports:
+      - "80:80"
+    networks:
+      - momo-store
+
+networks:
+  momo-store:
+    
