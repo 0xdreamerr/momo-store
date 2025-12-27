@@ -1,13 +1,11 @@
 # Momo Store
 
-Адрес = 178.154.225.29:31232 
-
 ## Ссылки
 
-1. Репозиторий инфраструктуры: https://gitlab.praktikum-services.ru/std-int-009-04/momo-infrastructure  
-2. Магазин: http://адрес/momo-store/  
-3. Grafana: http://адрес/grafana  
-4. Prometheus: http://адрес/  
+1. Репозиторий инфраструктуры: https://github.com/0xdreamerr/momo-infrastructure
+2. Магазин: http://адрес_ВМ/momo-store/  
+3. Grafana: http://адрес_ВМ/grafana  
+4. Prometheus: http://адрес_ВМ/  
 5. Nexus: https://nexus.praktikum-services.tech/repository/std-int-009-04-helm/
 
 ---
